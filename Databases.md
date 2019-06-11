@@ -1,0 +1,7 @@
+# Kafka
+
+# Redshift
+
+# AWS?
+
+# PostgreSQL
