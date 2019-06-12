@@ -19,7 +19,9 @@
 
 ## Form hypothesis, Analysis and Modeling
 ### Form hypothesis
+- [Probability and Statistics for Data Scientists](https://github.com/LiamWahahaha/big-data-analytics/wiki/%5BAnalysis%5D-Probability-and-Statistics-for-Data-Scientists)
 ### Analysis
+- [Probability and Statistics for Data Scientists](https://github.com/LiamWahahaha/big-data-analytics/wiki/%5BAnalysis%5D-Probability-and-Statistics-for-Data-Scientists)
 ### Modeling
 ## Evaluate and Present
 ## Applications
